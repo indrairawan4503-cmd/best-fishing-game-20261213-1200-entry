@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Old Angler's Creek — a week-long fishing trip</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2a2018;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #wrap {
+    width: 1280px;
+    height: 800px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    background: #f7e8c8;
+    cursor: crosshair;
+  }
+  #err {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #c94a3a;
+    font: 14px monospace;
+    background: #fff;
+    padding: 2px 6px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<div id="err"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
